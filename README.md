@@ -1,0 +1,2 @@
+# Software-engineering-project
+Group project designing an e-Consult healthcare system, featuring patient records, appointment management, SQL database queries and priority-based patient queuing. 
